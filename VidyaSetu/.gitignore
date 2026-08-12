@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local Environment & Secrets
+.env
+.env*.local
+!*.env.example
+
+# Build Outputs
+.next/
+dist/
+build/
+*.tsbuildinfo
+
+# Logs & Dump Files
+*.log
+structure.txt
+folder_structure.txt
+build.txt
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
