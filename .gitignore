@@ -12,19 +12,17 @@ node_modules/
 !*.env.example
 
 # Build & Compilation Outputs
-.next/
-dist/
+frontend/.next/
+backend/dist/
 build/
 out/
 *.tsbuildinfo
 
 # Next.js Auto-generated Types
-vidyasetu/next-env.d.ts
+frontend/next-env.d.ts
 
 # Temp Uploads
-public/uploads/temp/
 **/public/uploads/temp/
-**/uploads/temp/
 
 # Logs
 logs
